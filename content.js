@@ -3,7 +3,7 @@ window.EXPRESS_DATA = {
   demoBanner: {
     label: 'MODELO DEMONSTRATIVO · PACOTE PRESENÇA EXPRESS (R$ 690 – R$ 990)',
     backText: 'Voltar para a AS Pixel',
-    backUrl: 'https://alexandredesa1991.github.io/site-aspixel/#planos',
+    backUrl: 'https://aspixel.com.br/#planos',
   },
   business: {
     name: 'Brasa & Malte',
