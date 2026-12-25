@@ -2,8 +2,8 @@
 
 Demonstração navegável real e repositório-template base do pacote **Presença Express** da **AS Pixel**.
 
-- **Demo ao vivo:** https://alexandredesa1991.github.io/aspixel-demo-express/
-- **Site oficial AS Pixel:** https://alexandredesa1991.github.io/site-aspixel/
+- **Demo oficial:** https://aspixel.com.br/demos/express/
+- **Site oficial AS Pixel:** https://aspixel.com.br/
 
 ## Como usar para um novo cliente em minutos
 
