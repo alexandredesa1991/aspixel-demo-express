@@ -1,4 +1,4 @@
-# AS Pixel — Modelo & Template · Presença Express (R$ 690 – R$ 990)
+# AS Pixel — Modelo & Template · Presença Express (a partir de R$ 690)
 
 Demonstração navegável real e repositório-template base do pacote **Presença Express** da **AS Pixel**.
 
